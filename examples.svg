@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 324" width="1080" height="324" role="img" aria-labelledby="title desc">
+  <title id="title">Two minimal examples and a fixed one-edge change</title>
+  <desc id="desc">The subdivided K4, the square of a six-vertex path, and a three-page book with a leaf. The dashed orange edge from 0 to 2 is added in the final panel. Dark teal vertices form the right side.</desc>
+  <rect width="1080" height="324" rx="18" fill="#f5f8f9"/>
+  <path d="M355 24V300 M721 24V300" stroke="#d1dce2" stroke-width="1.5"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#102f48" font-size="21" font-weight="650">
+    <text x="178" y="41">Subdivided K₄</text>
+    <text x="538" y="41">Path square P₆²</text>
+    <text x="901" y="41">One extra edge</text>
+  </g>
+  <g fill="none" stroke="#466073" stroke-width="3.75" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M178 82 L65 165 L178 140 L291 165 L178 82 M65 165 L178 245 L291 165 M178 140 V245"/>
+    <path d="M402 208 L456 105 L510 208 L564 105 L618 208 L672 105 M402 208 H618 M456 105 H672"/>
+    <path d="M901 82 L788 165 L901 140 L1014 165 L901 245 L788 165 M901 140 V245 M901 140 L948 183 L901 245"/>
+    <path d="M901 82 L1014 165" stroke="#c35320" stroke-width="5" stroke-dasharray="9 9"/>
+  </g>
+  <g fill="#ffffff" stroke="#204961" stroke-width="2.3">
+    <circle cx="178" cy="82" r="16"/><circle cx="291" cy="165" r="16"/><circle cx="178" cy="245" r="16"/>
+    <circle cx="402" cy="208" r="16"/><circle cx="456" cy="105" r="16"/><circle cx="618" cy="208" r="16"/><circle cx="672" cy="105" r="16"/>
+    <circle cx="901" cy="82" r="16"/><circle cx="1014" cy="165" r="16"/><circle cx="901" cy="245" r="16"/><circle cx="948" cy="183" r="16"/>
+  </g>
+  <g fill="#096c67" stroke="#065d59" stroke-width="2">
+    <circle cx="65" cy="165" r="16"/><circle cx="178" cy="140" r="16"/>
+    <circle cx="510" cy="208" r="16"/><circle cx="564" cy="105" r="16"/>
+    <circle cx="788" cy="165" r="16"/><circle cx="901" cy="140" r="16"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#143751">
+    <text x="178" y="88">0</text><text x="65" y="171" fill="white">1</text><text x="291" y="171">2</text><text x="178" y="146" fill="white">3</text><text x="178" y="251">4</text>
+    <text x="402" y="214">0</text><text x="456" y="111">1</text><text x="510" y="214" fill="white">2</text><text x="564" y="111" fill="white">3</text><text x="618" y="214">4</text><text x="672" y="111">5</text>
+    <text x="901" y="88">0</text><text x="788" y="171" fill="white">1</text><text x="1014" y="171">2</text><text x="901" y="146" fill="white">3</text><text x="901" y="251">4</text><text x="948" y="189">5</text>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" fill="#34516a" font-size="17">
+    <text x="178" y="294">Remove 0, 2, 4</text>
+    <text x="538" y="294">Remove 0, 5, 1, 4</text>
+    <text x="901" y="294">Remove 0, 5, 2, 4</text>
+  </g>
+</svg>
